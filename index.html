@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Auto Mecânica Roni (demonstração)</title>
 <meta name="description" content="Oficina mecânica no Centro de Florianópolis com mais de 30 anos de experiência. Escolha o problema do carro e peça atendimento pelo WhatsApp.">
-<meta name="theme-color" content="#073b2a">
+<meta name="theme-color" content="#0a0a0a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script>document.documentElement.className='js'</script>
 </head>
 <body>
@@ -17,16 +17,16 @@
 <nav class="nav" aria-label="Principal"><a class="logo" href="#topo">Auto Mecânica <b>Roni</b></a><a class="pill sm" href="#atendimento">Pedir atendimento</a></nav>
 
 <header class="hero" id="topo">
-<i class="blob b1"></i><i class="blob b2"></i>
 <div class="gears" aria-hidden="true">
-<svg class="gear g1" viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="none" stroke="currentColor" stroke-width="16" stroke-dasharray="11 10.54"/><circle cx="60" cy="60" r="40" fill="currentColor"/><circle cx="60" cy="60" r="14" fill="#0d6b43"/></svg>
-<svg class="gear g2" viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="none" stroke="currentColor" stroke-width="16" stroke-dasharray="11 10.54"/><circle cx="60" cy="60" r="40" fill="currentColor"/><circle cx="60" cy="60" r="14" fill="#0d6b43"/></svg>
+<svg class="gear g1" viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="none" stroke="currentColor" stroke-width="16" stroke-dasharray="11 10.54"/><circle cx="60" cy="60" r="40" fill="currentColor"/><circle cx="60" cy="60" r="14" fill="#0a0a0a"/></svg>
+<svg class="gear g2" viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="none" stroke="currentColor" stroke-width="16" stroke-dasharray="11 10.54"/><circle cx="60" cy="60" r="40" fill="currentColor"/><circle cx="60" cy="60" r="14" fill="#0a0a0a"/></svg>
 </div>
 <div class="wrap">
 <p class="tag hi" style="--i:0"><i></i>Oficina no Centro de Florianópolis</p>
 <h1><span class="hi" style="--i:1">Seu carro</span> <span class="hi" style="--i:2">explicado</span> <span class="hi" style="--i:3">com clareza.</span></h1>
 <p class="lead hi" style="--i:4">Mais de 30 anos de experiência, atendimento transparente e fotos das peças antes da troca.</p>
 <a class="pill wh big shine hi" style="--i:5" href="#atendimento">Pedir atendimento</a>
+<ul class="info hi" style="--i:6"><li><b>30+ anos</b>de experiência</li><li><b>7h30 às 19h</b>segunda a sexta</li><li><b>Centro</b>R. Crispim Mira, 277</li></ul>
 </div>
 </header>
 
@@ -39,11 +39,11 @@
 <form class="card rv" id="form" novalidate>
 <fieldset><legend>Assunto (pode marcar mais de um)</legend>
 <div class="chips" id="op">
-<button type="button" data-v="Barulho estranho" aria-pressed="false">🔊 Barulho estranho</button>
-<button type="button" data-v="Bateria" aria-pressed="false">🔋 Bateria</button>
-<button type="button" data-v="Freios" aria-pressed="false">🛑 Freios</button>
-<button type="button" data-v="Revisão" aria-pressed="false">🔧 Revisão</button>
-<button type="button" data-v="Outro problema" aria-pressed="false">💬 Outro problema</button>
+<button type="button" data-v="Barulho estranho" aria-pressed="false">Barulho estranho</button>
+<button type="button" data-v="Bateria" aria-pressed="false">Bateria</button>
+<button type="button" data-v="Freios" aria-pressed="false">Freios</button>
+<button type="button" data-v="Revisão" aria-pressed="false">Revisão</button>
+<button type="button" data-v="Outro problema" aria-pressed="false">Outro problema</button>
 </div></fieldset>
 <div class="row">
 <label>Seu nome<input id="nome" autocomplete="given-name" placeholder="Ex.: Maria"></label>
@@ -53,7 +53,7 @@
 <div class="chips" id="per"><button type="button" data-v="Manhã" aria-pressed="true">Manhã</button><button type="button" data-v="Tarde" aria-pressed="false">Tarde</button></div></fieldset>
 <label>Quer contar mais? (opcional)<textarea id="obs" rows="3" placeholder="Ex.: faz um barulho ao frear"></textarea></label>
 <p class="err" id="err" role="alert" hidden>Escolha pelo menos um assunto para continuar.</p>
-<a class="pill wa big shine" id="zap" target="_blank" rel="noopener" href="https://wa.me/5548988152902">💬 Enviar pelo WhatsApp</a>
+<a class="pill wa big shine" id="zap" target="_blank" rel="noopener" href="https://wa.me/5548988152902">Enviar pelo WhatsApp</a>
 <small>Você será levado ao WhatsApp com a mensagem pronta.</small>
 </form>
 </section>
@@ -61,9 +61,9 @@
 <section class="sec">
 <h2 class="rv">Por que vir aqui</h2>
 <div class="grid">
-<div class="feat rv"><span class="ico">⏳</span><h3><b class="num" data-to="30">30</b>+ anos</h3><p>Mais de 30 anos de experiência em mecânica.</p></div>
-<div class="feat rv"><span class="ico">📸</span><h3>Fotos das peças</h3><p>Você recebe fotos das peças antes da troca.</p></div>
-<div class="feat rv"><span class="ico">🤝</span><h3>Atendimento transparente</h3><p>Explicamos o problema do seu carro com clareza.</p></div>
+<div class="feat rv"><span class="ico" aria-hidden="true">01</span><h3><b class="num" data-to="30">30</b>+ anos</h3><p>Mais de 30 anos de experiência em mecânica.</p></div>
+<div class="feat rv"><span class="ico" aria-hidden="true">02</span><h3>Fotos das peças</h3><p>Você recebe fotos das peças antes da troca.</p></div>
+<div class="feat rv"><span class="ico" aria-hidden="true">03</span><h3>Atendimento transparente</h3><p>Explicamos o problema do seu carro com clareza.</p></div>
 </div>
 </section>
 
@@ -73,7 +73,7 @@
 <span class="st" id="st" hidden><i></i><b></b></span>
 <p><b>R. Crispim Mira, 277, Centro</b><br>Florianópolis</p>
 <p>Segunda a sexta, 7h30 às 19h<br><a href="tel:+5548988152902">(48) 98815-2902</a></p>
-<div class="acts"><a class="pill wh" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Auto+Mec%C3%A2nica+Roni&amp;query_place_id=ChIJr56_dSo5J5URntDlITNszu0">📍 Abrir no Google Maps</a><a class="pill ol" href="tel:+5548988152902">📞 Ligar</a></div>
+<div class="acts"><a class="pill wh" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Auto+Mec%C3%A2nica+Roni&amp;query_place_id=ChIJr56_dSo5J5URntDlITNszu0">Abrir no Google Maps</a><a class="pill ol" href="tel:+5548988152902">Ligar</a></div>
 </div>
 </section>
 
@@ -89,7 +89,7 @@
 
 <footer><p><b>Auto Mecânica Roni</b><br>R. Crispim Mira, 277, Centro, Florianópolis</p><p class="demo">Proposta de site. Ainda não é o site oficial da empresa.</p></footer>
 
-<a class="fab" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener" href="https://wa.me/5548988152902?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Auto%20Mec%C3%A2nica%20Roni%20e%20gostaria%20de%20falar%20com%20voc%C3%AAs.">💬</a>
+<a class="fab" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener" href="https://wa.me/5548988152902?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Auto%20Mec%C3%A2nica%20Roni%20e%20gostaria%20de%20falar%20com%20voc%C3%AAs."><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
 <script src="script.js"></script>
 </body>
 </html>
