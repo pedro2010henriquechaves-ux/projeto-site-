@@ -21,7 +21,7 @@ const link=()=>{zap.href='https://wa.me/'+N+'?text='+encodeURIComponent(texto())
 /* efeitos */
 function burst(el,n){
 if(rm)return;
-const r=el.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,E=['🔧','⚙️','🚗','💚'];
+const r=el.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,E=['✦','●','■','✦'];
 for(let i=0;i<n;i++){
 const s=document.createElement('i');s.className='pum';s.textContent=E[i%4];
 s.style.left=x+'px';s.style.top=y+'px';document.body.append(s);
@@ -50,7 +50,7 @@ e.preventDefault();err.hidden=false;
 form.classList.remove('shake');void form.offsetWidth;form.classList.add('shake');
 $('#op').scrollIntoView({behavior:rm?'auto':'smooth',block:'center'});
 ops[0].focus({preventScroll:true});return}
-link();burst(zap,14);aviso('Abrindo o WhatsApp… é só tocar em enviar. 💚')});
+link();burst(zap,14);aviso('Abrindo o WhatsApp… é só tocar em enviar.')});
 
 /* entrada ao rolar e contador */
 function cont(n){
